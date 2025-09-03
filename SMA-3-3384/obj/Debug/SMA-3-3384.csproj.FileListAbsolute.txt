@@ -1,0 +1,8 @@
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\obj\Debug\SMA-3-3384.csproj.AssemblyReference.cache
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\obj\Debug\SMA-3-3384.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\bin\Debug\SMA-3-3384.exe.config
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\bin\Debug\SMA-3-3384.exe
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\bin\Debug\SMA-3-3384.pdb
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\obj\Debug\SMA-3-3384.exe
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\obj\Debug\SMA-3-3384.pdb
+C:\Users\UCLAB504\source\repos\SMA-3-3384\SMA-3-3384\obj\Debug\SMA-3-3384.exe.config
